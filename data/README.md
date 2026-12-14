@@ -17,7 +17,3 @@ Each split contains:
 | `cv2_mask/<name>.png` | instance mask (0 = background, k = k-th yardang) |
 | `labelme_json/<name>_json/label_names.txt` | line k = name of instance k, e.g. `mesa7` |
 | `json/<name>.json` | original LabelMe annotation |
-
-The JSON files contain 7,639 polygons, as reported in the paper. The masks contain 7,619 instances,
-because 20 polygons share their label name with another polygon in the same patch and were merged
-by `labelme_json_to_dataset`.
