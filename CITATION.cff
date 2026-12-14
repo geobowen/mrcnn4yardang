@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: mrcnn4yardang
+authors:
+  - family-names: Gao
+    given-names: Bowen
+repository-code: "https://github.com/geobowen/mrcnn4yardang"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Automated Characterization of Yardangs Using Deep Convolutional Neural Networks"
+  authors:
+    - family-names: Gao
+      given-names: Bowen
+    - family-names: Chen
+      given-names: Ninghua
+    - family-names: Blaschke
+      given-names: Thomas
+    - family-names: Wu
+      given-names: Chase Q.
+    - family-names: Chen
+      given-names: Jianyu
+    - family-names: Xu
+      given-names: Yaochen
+    - family-names: Yang
+      given-names: Xiaoping
+    - family-names: Du
+      given-names: Zhenhong
+  journal: "Remote Sensing"
+  volume: 13
+  issue: 4
+  start: 733
+  year: 2021
+  doi: "10.3390/rs13040733"

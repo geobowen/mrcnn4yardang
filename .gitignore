@@ -1,0 +1,11 @@
+data/*
+!data/README.md
+weights/*
+!weights/README.md
+logs/
+outputs/
+*.h5
+*.pdf
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
